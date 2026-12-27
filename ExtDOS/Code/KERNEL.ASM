@@ -53,7 +53,7 @@ PRINT:
 .DONE:
     ret
 
-prompt db 'C:\>', 0
+PROMPT db 'C:\>', 0
 NEWLN db 13, 10, 0
 ERR_UNKWN_CMD db 'Bad Command or File Name', 13, 10, 0
 times 510-($-$$) db 0
